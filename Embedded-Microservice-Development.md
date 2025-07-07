@@ -22,7 +22,9 @@ Please visit https://github.com/orgs/MicroserviceStore/repositories and locate t
 
     ![image](https://github.com/user-attachments/assets/34cd74c8-67fe-4a13-8b03-3797cda464c7)
 
-    iv. And follow the Template Repository specific instructions to generate the "Microservice Package" to submit to the Microservice Store.
+    iv. And follow the Template Repository-specific instructions to generate the "Microservice Package" to submit to the Microservice Store. 
+    Please see [An-Example-Microservice-using-C-and-GNU-GCC](https://github.com/MicroserviceStore/us-Template/wiki/An-Example-Microservice-using-C-Programming-Language-and-GNU-GCC) for an example.
 
+    v. And submit your Microservice to the Microservice Store.
 
 ***
