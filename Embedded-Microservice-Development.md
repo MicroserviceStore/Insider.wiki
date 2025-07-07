@@ -6,7 +6,7 @@ Once the Microservice is created in the Microservice Store, the developer begins
 1. **Download a Template Repository**: Microservices development is environment-agnostic, and the developer can use any programming language, toolchain and development environment. Microservice Store offers several template repositories for developers to get started with their development.
 Please visit https://github.com/orgs/MicroserviceStore/repositories and locate the template projects, such as us-Template-C, which is a template project designed for C Programmers.
 
-Clone the repository and follow the ReadMe(README.MD) files for the SDK-specific instructions.
+    Clone the repository and follow the ReadMe(README.MD) files for the SDK-specific instructions.
 
 ***
 
