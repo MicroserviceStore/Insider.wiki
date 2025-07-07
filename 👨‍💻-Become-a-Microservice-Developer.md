@@ -28,6 +28,7 @@ After submitting the form:
 
     * 💰 Monetise your work across the embedded ecosystem
 
+![image](https://github.com/user-attachments/assets/ce0230f1-b495-4d8a-8af6-655a01b93743)
 
 ***
 
