@@ -10,7 +10,7 @@ To start building and monetising Microservices, you'll first need to register as
 
 🆔 **IMPORTANT**: Your Unique Developer ID
 
-Every developer or vendor is assigned a 32-bit unique ID in HEX-string format; this ID will be used when deploying your Microservices.
+Every developer or vendor is assigned a 32-bit unique ID in HEX-string format.
 
 💡 Tip: You can embed initials or names using ASCII-based HEX.
 For example, if your name is BOB, you might choose: 424F4200 (42 = B, 4F = O, 42 = B, 00 = padding)
