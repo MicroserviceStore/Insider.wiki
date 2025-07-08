@@ -37,4 +37,4 @@ Once you’ve published your first Microservice:
 
 ***
 
-🎉 Welcome aboard — your journey into scalable embedded software innovation starts here.
+🎉 Welcome aboard! Your journey into scalable embedded software innovation starts here.
