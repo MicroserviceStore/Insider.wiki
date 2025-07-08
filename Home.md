@@ -4,21 +4,21 @@ This is your starting point for building, submitting, and monetising Microservic
 
 👣 Start Here
 
-* 👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/%F0%9F%A7%A9-Create-Your-First-Microservice-in-the-Microservice-Store)
+* 👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store)
 
     Set up your Microservice entry in the Store with just a few simple steps. This is the foundation for your development and future deployments.
 
 🚀 Build Your Microservice
 
-* 👉 [Become a Microservice Developer](https://github.com/MicroserviceStore/us-Template/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-Become-a-Microservice-Developer)
+* 👉 [Become a Microservice Developer](https://github.com/MicroserviceStore/us-Template/wiki/Become-a-Microservice-Developer)
 
     Learn how the Microservice development workflow works, from templates to SDKs and packaging.
 
-* 👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/An-Example-Microservice-using-C-Programming-Language-and-GNU-GCC)
+* 👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC)
 
     A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out.
 
-* 👉 [Getting Started with Microservice Development](https://github.com/MicroserviceStore/us-Template/wiki/Embedded-Microservice-Development)
+* 👉 [Getting Started with Microservice Development](https://github.com/MicroserviceStore/us-Template/wiki/Getting-Started-with-Microservice-Development)
 
     A deeper look at how to use SDKs, toolchains, and templates to create production-grade Microservices.
 
