@@ -16,7 +16,7 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
 
     📥 Follow this guide to download architecture-specific SDKs:
 
-    [📚 Create Your First Microservice](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-Microservice-Store)
+    [📚 Create Your First Microservice](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store)
 
 ***
 
@@ -48,7 +48,7 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
     Login to your Microservice Store dashboard and upload your Microservice Package.
 
     📘 Reference:
-    [Create Your First Microservice in the Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-Microservice-Store)
+    [Create Your First Microservice in the Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store)
 
 
 ***
