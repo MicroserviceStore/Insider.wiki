@@ -4,7 +4,7 @@ This is your starting point for building, submitting, and monetising Microservic
 
 👣 Start Here
 
-* 👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-Microservice-Store)
+* 👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/%F0%9F%A7%A9-Create-Your-First-Microservice-in-the-Microservice-Store)
 
     Set up your Microservice entry in the Store with just a few simple steps. This is the foundation for your development and future deployments.
 
