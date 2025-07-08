@@ -3,7 +3,7 @@ To start building and monetising Microservices, you'll first need to register as
 📍 Register here:
     👉 [www.microservicestore.com/Account/Developer/Register](https://www.microservicestore.com/Account/Developer/Register)
 
-![image](https://github.com/user-attachments/assets/023a6f2e-527b-42fc-a7a3-04ccaf0cb1db)
+    ![image](https://github.com/user-attachments/assets/023a6f2e-527b-42fc-a7a3-04ccaf0cb1db)
 
 ***
 
@@ -33,8 +33,8 @@ After submitting the form:
 ***
 
 🌟 Welcome aboard!
-By joining the Microservice Store, you're not just publishing software. You’re becoming part of a movement to reshape how embedded systems are built, secured, and scaled.
+    By joining the Microservice Store, you're not just publishing software. You’re becoming part of a movement to reshape how embedded systems are built, secured, and scaled.
 
-We’re thrilled to have you with us on this journey. Let’s build the future — one Microservice at a time.
+🌟 We’re thrilled to have you with us on this journey. Let’s build the future — one Microservice at a time.
 
 🤝 Welcome to the next era of embedded innovation.
