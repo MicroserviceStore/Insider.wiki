@@ -31,7 +31,7 @@ Once your Microservice is created in the Microservice Store, you're ready to sta
 
     iv. 📚 Follow your template’s README.md to build your Microservice package.
 
-    📘 Example guide 👉 [An Example Microservice using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/An-Example-Microservice-using-C-Programming-Language-and-GNU-GCC)
+    📘 Example guide 👉 [An Example Microservice using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC)
 
 
 ***
