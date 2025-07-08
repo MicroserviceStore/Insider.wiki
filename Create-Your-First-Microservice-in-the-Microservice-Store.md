@@ -42,7 +42,7 @@ You’re just a few steps away from entering the embedded economy. Let’s walk 
 
     🧱 Self-contained, handling all functionality internally
 
-    🔌 Resource-dependent, using external system resources (e.g., IP stack, TLS, Hashing)
+    🔌 Or, Resource-dependent, using external system resources (e.g., IP stack, TLS, Hashing)
 
     To declare dependencies, you can select from a list of Universal Resources defined by the Microservice Runtime. These will be automatically provided to your Microservice during execution.
 
