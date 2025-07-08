@@ -53,7 +53,7 @@ You’re just a few steps away from entering the embedded economy. Let’s walk 
 
 5. 📦 Add Microservice Versions and Deployment Packages
 
-    Each Microservice can support multiple versions, and each version can have CPU-specific packages. (See the [Link](https://github.com/MicroserviceStore/us-Template/wiki/Embedded-Microservice-Development) for details)
+    Each Microservice can support multiple versions, and each version can have CPU-specific packages. (See the [Link](https://github.com/MicroserviceStore/us-Template/wiki/Getting-Started-with-Microservice-Development) for details)
 
     Here’s how to add them:
 
