@@ -16,7 +16,7 @@ This is your starting point for building, submitting, and monetising Microservic
 
 * 👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/An-Example-Microservice-using-C-Programming-Language-and-GNU-GCC)
 
-    A hands-on guide to writing a Microservice using C and GCC — great for embedded developers starting out.
+    A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out.
 
 * 👉 [Getting Started with Microservice Development](https://github.com/MicroserviceStore/us-Template/wiki/Embedded-Microservice-Development)
 
@@ -33,7 +33,7 @@ Once you’ve published your first Microservice:
 
 * You’ll be notified about device usage and monetisation.
 
-* Future updates are secure and automatic — no need for individual customer management.
+* Future updates are secure and automatic, with no need for individual customer management.
 
 ***
 
