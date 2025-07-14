@@ -38,7 +38,7 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
     > make package CONFIG=<CONFIG_NAME>
 
     📌 This creates a ZIP file at:
-    > Output\<CPUCORE>\GCC\MSStore_<MICROSERVICE_UNIQUENAME>_<VERSION_STR>.zip
+    > Output\ \<CPUCORE>\GCC\MSStore_<MICROSERVICE_UNIQUENAME>_<VERSION_STR>.zip
 
     More details in the template's README.MD.
 
