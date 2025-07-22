@@ -3,7 +3,7 @@ To start building and monetising Microservices, you'll first need to register as
 📍 Register here:
     👉 [www.microservicestore.com/Account/Developer/Register](https://www.microservicestore.com/Account/Developer/Register)
 
-![image](https://github.com/user-attachments/assets/023a6f2e-527b-42fc-a7a3-04ccaf0cb1db)
+    ![image](https://github.com/user-attachments/assets/023a6f2e-527b-42fc-a7a3-04ccaf0cb1db)
 
 ***
 
@@ -29,7 +29,7 @@ After submitting the form:
 
     * 💰 Monetise your work across the embedded ecosystem
 
-![image](https://github.com/user-attachments/assets/ce0230f1-b495-4d8a-8af6-655a01b93743)
+    ![image](https://github.com/user-attachments/assets/ce0230f1-b495-4d8a-8af6-655a01b93743)
 
 ***
 
