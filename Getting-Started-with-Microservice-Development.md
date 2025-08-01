@@ -25,7 +25,7 @@ Once your Microservice is created in the Microservice Store, you're ready to sta
 
     ii. 🧑‍💻 Open Developer Zone → click "Download Microservice SDK"
 
-    iii. 🧭 In the popup, select CPU Architecture, and download to \Microservice-Template-<Toolchain>\Environment\CPU
+    iii. 🧭 In the popup, select CPU Architecture, and download to \Microservice-Template-\<Toolchain\>\Environment\CPU
 
     ![image](https://github.com/user-attachments/assets/34cd74c8-67fe-4a13-8b03-3797cda464c7)
 
