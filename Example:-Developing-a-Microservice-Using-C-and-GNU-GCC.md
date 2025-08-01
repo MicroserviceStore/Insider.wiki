@@ -2,11 +2,15 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
 
 ***
 
-1. 🧱 **Step 1: Clone the Template Repository**
+1. 🧱 **Step 1: Create a Repository using the Template Repository**
 
-    Start by cloning the official C template repository to kick off your development:
+    You can use the following template C repository to create your Microservice repository.
 
     🔗 https://github.com/MicroserviceStore/us-Template-C
+
+
+    <img width="1162" height="432" alt="image" src="https://github.com/user-attachments/assets/91467a64-3409-48ac-9665-bca9f27f858a" />
+
 
 ***
 
