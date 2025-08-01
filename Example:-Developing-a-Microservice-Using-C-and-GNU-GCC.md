@@ -9,7 +9,7 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
     🔗 https://github.com/MicroserviceStore/us-Template-C
 
 
-    <img width="1162" height="432" alt="image" src="https://github.com/user-attachments/assets/91467a64-3409-48ac-9665-bca9f27f858a" />
+    <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/91467a64-3409-48ac-9665-bca9f27f858a" />
 
 
 ***
