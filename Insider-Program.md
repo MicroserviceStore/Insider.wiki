@@ -15,9 +15,6 @@ And, imagine a Platform;
 </p>
 
 ***
-<p align="center">
-<img width="512" height="300" alt="Screenshot 2025-07-23 221052" src="https://github.com/user-attachments/assets/f01365ca-cb36-41ef-a7e8-901411e56395" />
-</p>
 
 You’re part of a small group helping shape the future of embedded software.
 
