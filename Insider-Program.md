@@ -22,7 +22,7 @@ We’ll use this space to share updates 📢, answer your questions 💬, and ga
 
 Your insights are invaluable. This is where real change starts, and we’re excited to build it with you. 🚀
 
-👉 OUR EXPECTATION FROM YOU: This platform is designed to solve the developer challenges. Please provide feedback if anything is not easy to understand or use, and we will work to create the most developer-friendly environment for everyone.
+_👉 OUR EXPECTATION FROM YOU: This platform is designed to solve the developer challenges. Please provide feedback if anything is not easy to understand or use, and we will work to create the most developer-friendly environment for everyone._
 
 Please;
 
