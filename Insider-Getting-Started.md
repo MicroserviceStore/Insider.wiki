@@ -10,14 +10,19 @@ We need three accounts from you.
 
     Create accounts in the Store with just a few simple steps. This is the foundation for your development and future deployments.
 
-    📍[Create Developer Account:](http://154.53.182.189:8080/Account/Developer/Register)  [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register)
-
-    📍[Create Product Vendor Account:](http://154.53.182.189:8080/Account/Developer/Register)  [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register)​
-​​    
-​​    > 🆔 IMPORTANT: Your Unique ID: Every developer is assigned a 32-bit unique ID in HEX-string format.
+    > 🆔 **IMPORTANT**: We will request a Unique ID during registration. Every account is assigned a 32-bit unique ID in HEX-string format. Please keep these IDs, we will ask you to share them with us to get Insider Access.
     > 💡 Tip: You can embed initials or names using ASCII-based HEX. For example, if your name is "BOB", you might choose: 424F4200 (42 = B, 4F = O, 42 = B, 00 = padding)
 
-Please share your the e-mails you used to register, 
+    📍Create Developer Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register)
+
+    📍Create Product Vendor Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register)​
+​
+
+2. 👉 Share your details accounts with info@newembeddedera.com
+
+    > - Developer and Product Vendor UniqueID
+
+    > - GitHub Account
 
 
 2. ​​​🚀 Create Your First Microservice
