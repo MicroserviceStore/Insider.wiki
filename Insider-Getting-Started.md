@@ -18,6 +18,8 @@
 
     > - GitHub Account: We will share the private Insider Repositories & SDKs.
 
+    You will then receive an email about the approvals.
+
 2. ​​​🚀 Create Your First Microservice
 ​
     👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store)
