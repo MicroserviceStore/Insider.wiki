@@ -5,7 +5,7 @@ This is not a technical solution. It’s a market shift.
 * 👉 And a new generation of secure, adaptable, intelligent devices begins to emerge.
 
 <p align="center">
-<img width="300" height="331" alt="aaa" src="https://github.com/user-attachments/assets/eecb79a5-83f5-4786-93e4-43cf98533f5d" />
+<img width="326" height="360" alt="image" src="https://github.com/user-attachments/assets/b5d6788c-1922-4afd-8309-4b96acbc3b2f" />
 </p>
 
 And, imagine a Platform; 
