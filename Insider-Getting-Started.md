@@ -1,8 +1,8 @@
-We need two accounts from you.
+We need three accounts from you.
 
 1. "Microservice Developer": Allows you to create and distribute your Microservices.
 2. "Product Vendor": Allows you to install and run Microservices from the Store on the test devices.
-3. GitHub Account; We will share the repositories.
+3. GitHub Account; We will be sharing the Insider repositories and SDKs.
 
 👣 Start Here
 
