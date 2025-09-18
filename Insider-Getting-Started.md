@@ -14,6 +14,7 @@ We need three accounts from you.
 
     📍[Create Product Vendor Account:](http://154.53.182.189:8080/Account/Developer/Register)  [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register)
 ​
+
 ​​    > 🆔 IMPORTANT: Your Unique ID: Every developer is assigned a 32-bit unique ID in HEX-string format.
     > 💡 Tip: You can embed initials or names using ASCII-based HEX. For example, if your name is "BOB", you might choose: 424F4200 (42 = B, 4F = O, 42 = B, 00 = padding)
 
