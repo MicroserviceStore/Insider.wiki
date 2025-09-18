@@ -8,8 +8,7 @@ You’re just a few steps away from entering the embedded economy. Let’s walk 
 
     * Click “➕ Add New Microservice”
 
-    ![image](https://github.com/user-attachments/assets/1f463470-76d9-426e-bd25-df6faf7a2001)
-
+    <img width="750" height="185" alt="image" src="https://github.com/user-attachments/assets/64135b99-cc1f-4a4e-909d-4257b008187e" />
 
 ***
 
@@ -23,8 +22,9 @@ You’re just a few steps away from entering the embedded economy. Let’s walk 
 
     ![image](https://github.com/user-attachments/assets/cf0b556f-0dec-49bd-a8fd-19f8f9fdcee4)
 
-    Make sure to be concise and clear, this is how vendors will recognise and understand your Microservice.
+    Ensure that you are concise and clear; this is how vendors will recognise and understand your Microservice.
 
+    > 📍 **Important**: This is a Developer & Contributor-Driven platform, and if you think the Microservice Categories&SubCategories do not include your Microservice Category, please request new Category definitions here [New Microservice Category Request](https://github.com/MicroserviceStore/Insider/discussions/1)
 
 ***
 
@@ -48,7 +48,7 @@ You’re just a few steps away from entering the embedded economy. Let’s walk 
 
     ![image](https://github.com/user-attachments/assets/fb44b680-dc34-4432-95ce-a60f31992df3)
 
-
+    > 📍 **Important**: This is a Developer & Contributor-Driven platform, and if you think the Universal Resources do not include the resource you need, please request new Universal Resource definitions here [New Universal Resource Request](https://github.com/MicroserviceStore/Insider/discussions/2)
 ***
 
 5. 📦 Add Microservice Versions and Deployment Packages
