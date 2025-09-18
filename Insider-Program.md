@@ -11,7 +11,7 @@ This is not a technical solution. It’s a market shift.
 And, imagine a Platform; 
 
 <p align="center">
-<img width="500" height="350" alt="MicroserviceVendorsSales3" src="https://github.com/user-attachments/assets/875bb952-c30a-4519-9b7f-7e2d400f48bf" />
+<img width="541" height="376" alt="image" src="https://github.com/user-attachments/assets/67e50ae7-7c86-4403-941c-76f0b7078884" />
 </p>
 
 ***
