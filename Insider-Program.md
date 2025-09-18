@@ -26,7 +26,7 @@ _👉 OUR EXPECTATION FROM YOU: This platform is designed to solve the developer
 
 Please;
 
-👉 Use https://github.com/NewEmbedded/Insider/discussions/2 to start your journey.
+👉 Use https://github.com/MicroserviceStore/Insider/wiki/Insider-Getting-Started to start your journey.
 
 👉 Use [Discussions ](https://github.com/MicroserviceStore/Insider-Dev/discussions)to ask your questions.
 
