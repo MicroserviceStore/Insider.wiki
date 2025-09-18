@@ -1,9 +1,3 @@
-We need three accounts from you.
-
-1. "Microservice Developer": Allows you to create and distribute your Microservices.
-2. "Product Vendor": Allows you to install and run Microservices from the Store on the test devices.
-3. GitHub Account; We will be sharing the Insider repositories and SDKs.
-
 👣 Start Here
 
 1. 👉 Create "Developer" and "Product Vendor" Accounts.
@@ -20,10 +14,9 @@ We need three accounts from you.
 
 2. 👉 Share your details accounts with info@newembeddedera.com
 
-    > - Developer and Product Vendor UniqueID
+    > - "Developer" and "Product Vendor" UniqueID: We will enable the "Insider" privileges in your accounts.
 
-    > - GitHub Account
-
+    > - GitHub Account: We will share the private Insider Repositories & SDKs.
 
 2. ​​​🚀 Create Your First Microservice
 ​
