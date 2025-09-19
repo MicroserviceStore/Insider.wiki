@@ -30,8 +30,6 @@
 
     A deeper look at how to use SDKs, toolchains, and templates to create production-grade Microservices.
 
-​
+    👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC)
 
-👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC)
-
-A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out.
+    A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out.
