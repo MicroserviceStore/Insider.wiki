@@ -28,10 +28,9 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
 
     Open the template project and follow the instructions in:
 
-    📄 us-Template-C/README.MD
+    📄 [us-Template-C/README.md](https://github.com/MicroserviceStore/us-Template-C/blob/main/README.md)
 
     This file walks you through creating and customising your Microservice logic.
-
 
 ***
 
