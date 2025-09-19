@@ -11,7 +11,6 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
 
     <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/91467a64-3409-48ac-9665-bca9f27f858a" />
 
-
 ***
 
 2. 🧠 Step 2: Download CPU-Specific Development Files
@@ -32,8 +31,8 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
 
     This file walks you through creating and customising your Microservice logic.
 
-    Please see a minimal example as step-by-step commits; https://github.com/MicroserviceStore/us-Minimal/commits/main/
-    <img width="1092" height="569" alt="image" src="https://github.com/user-attachments/assets/7caa9878-e13f-4153-882d-4bb0f052576e" />
+    📌 Please see a minimal example as step-by-step commits; https://github.com/MicroserviceStore/us-Minimal/commits/main/
+    <img width="700" alt="image" src="https://github.com/user-attachments/assets/7caa9878-e13f-4153-882d-4bb0f052576e" />
 
 ***
 
@@ -46,12 +45,12 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
     📌 This creates a ZIP file at:
     > Output\ \<CPUCORE>\GCC\MSStore_<MICROSERVICE_UNIQUENAME>_<VERSION_STR>.zip
 
-    More details in the template's README.MD.
+    For more details, refer to the template's README.md.
 
 ***
 
 5. 🚀 Step 5: Submit to Microservice Store
-    Login to your Microservice Store dashboard and upload your Microservice Package.
+    Log in to your Microservice Store dashboard and upload your Microservice Package.
 
     📘 Reference:
     [Create Your First Microservice in the Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store)
