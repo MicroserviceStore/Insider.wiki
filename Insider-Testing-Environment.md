@@ -2,7 +2,7 @@ Microservice Store provides a (remote) Test Environment for Insiders where the I
 
 "Embedded Microservices for Microcontrollers" provided by Microservice Store are platform-agnostic, and supported for almost all architectures, from application-level processors to minimal Microcontrollers/MCUs; even on Arm Cortex-M0!
 
-The testing environment is
+## 1. The Remote Test Board
 
 > [STM32-IoTNode](https://www.st.com/en/evaluation-tools/b-l475e-iot01a.html) - STMicro STM32L4 - Arm Cortex-M4 | WIFI Connectivity
 <br>
@@ -15,4 +15,12 @@ The testing environment is
 >  - _**Secure**_ (isolated, access-controlled spaces, fully authenticated, confidential, PSA/SESIP Compliant with fully automated lifecycle)
 >  - _**High Performance**_ (No heavy interpreters, Native Machine Binaries with no overhead)
 > products.
+
+## 2. How to Run the Tests
+
+### 2.1. Log in to "Product Vendor Account"
+i. The remote board tests will be running through the test products, so please log in first. [NewEmbeddedEraIP]/Account/Device/Login
+ii. Create a product 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/86085c13-804a-40dc-8870-5f8d041d2de2" />
+iii.
 
