@@ -32,6 +32,9 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
 
     This file walks you through creating and customising your Microservice logic.
 
+    Please see a minimal example as step-by-step commits; https://github.com/MicroserviceStore/us-Minimal/commits/main/
+    <img width="1092" height="569" alt="image" src="https://github.com/user-attachments/assets/7caa9878-e13f-4153-882d-4bb0f052576e" />
+
 ***
 
 4. 📦 Step 4: Package Your Microservice
