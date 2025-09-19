@@ -33,3 +33,5 @@
     👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC)
 
     A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out.
+
+    If you have not submitted your Microservice to the Microservice store, get back to [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) and see the "Add Microservice Versions and Deployment Packages" section. 
