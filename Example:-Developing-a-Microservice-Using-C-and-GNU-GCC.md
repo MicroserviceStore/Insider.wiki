@@ -56,9 +56,23 @@ Microservice development is toolchain-agnostic; you’re free to use any languag
     [Create Your First Microservice in the Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store)
 
 
+5. 🚀 Step 6: Testing the Microservice with User Application
+    The developer is free to develop any user application on any platform, but the template repository also generates a user application that calls the Microservice using the Microservice User API.
+
+    > make testapp CONFIG=<CONFIG_NAME>
+
+    This command will generate a test application binary, using the Test Application source file running in the User App Simulator, called <USERVICE_NAME>_TestApp.bin under 
+    > Output\ \<CPUCORE>\GCC\Image
+
+    [**IMPORTANT**] The Microservice Store may request the RAM Capacity. You can see the RAM Capacity in the build output. 
+
+    <img width="700" alt="image" src="https://github.com/user-attachments/assets/c25d5176-eade-4dc4-aeae-22eb96a3aa10" />
+
+    Please use this value when you add a User App in the Product Dashboard.
+
 ***
 
-6. 🎉 Congratulations — you’ve just taken your first step into the new embedded era!
+7. 🎉 Congratulations — you’ve just taken your first step into the new embedded era!
 
     ✅ You’ve created and packaged a 🔒 fully isolated, 📦 deployable Microservice, ready for 🌐 secure distribution and 💰 monetisation.
 
