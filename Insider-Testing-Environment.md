@@ -19,8 +19,17 @@ Microservice Store provides a (remote) Test Environment for Insiders where the I
 ## 2. How to Run the Tests
 
 ### 2.1. Log in to "Product Vendor Account"
-i. The remote board tests will be running through the test products, so please log in first. [NewEmbeddedEraIP]/Account/Device/Login
-ii. Create a product 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/86085c13-804a-40dc-8870-5f8d041d2de2" />
-iii.
+
+> i. The remote board tests will be running through the test products, so please log in first. [NewEmbeddedEraIP]/Account/Device/Login
+
+> ii. Create a product 
+
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/86085c13-804a-40dc-8870-5f8d041d2de2" />
+
+> iii. Set the values for the test device
+
+> <img width="600" alt="image" src="https://github.com/user-attachments/assets/da30eb1f-8d6f-4088-aba0-996abd38a608" />
+
+> Here, please select "STM32L475VGTx" from the device list, which is the Microcontroller used in the test board (STM32-IoTNode).
+
 
