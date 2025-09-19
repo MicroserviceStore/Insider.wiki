@@ -32,3 +32,32 @@ i. The remote board tests will be running through the test products, so please l
 
 > Here, please select "STM32L475VGTx" from the device list, which is the Microcontroller used in the test board (STM32-IoTNode).
 
+> And it will be added to the Product List
+
+> <img width="722" height="280" alt="image" src="https://github.com/user-attachments/assets/8e27a343-7d71-401e-9af4-964f52efad4d" />
+
+> Now, click the product to configure it for test purposes.
+
+> iv. Add the required Resources; Test board defines two resources for Microservices: "BSP, a Logical Resource, to access BSP over a SW API", and "Internet, a Universal Resource, to access the Internet"
+> Please add BSP as a Logical Resource, 
+
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/e2ff1a82-8056-4e60-abc7-fc33f910a140" />
+
+> and the Internet as a Universal Resource
+
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/249222c6-6511-4245-8b44-77738e8ce45c" />
+
+> <img width="671" alt="image" src="https://github.com/user-attachments/assets/3294e964-868e-48dc-a113-bde62b9c5cca" />
+
+> v. Configure the Device (Setting Root Params); The device needs to connect to the Internet, and we need to set the STM32-IoT-Node EVAL WIFI SSID and Pass values in the Root Params.
+
+> Please enter
+
+> * SSID: MSStoreWIFI
+> * Pass: m2St0reW1F1Pass
+
+Microservice Runtime will connect to WIFI Router in the test lab using these credentials.
+
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/6eb9a5cf-b160-4b17-9fce-a9d496beee80" />
+
+
