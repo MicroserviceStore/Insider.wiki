@@ -4,8 +4,7 @@ Microservice Store provides a (remote) Test Environment for Insiders where the I
 
 The testing environment is
 
-> [STM32-IoTNode](https://www.st.com/en/evaluation-tools/b-l475e-iot01a.html)
->  - Arm Cortex-M4 with WIFI Connectivity
+> [STM32-IoTNode](https://www.st.com/en/evaluation-tools/b-l475e-iot01a.html) - STMicro STM32L4 - Arm Cortex-M4 with WIFI Connectivity
 <br>
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/99c092f2-6dcd-4bc4-aaeb-320704f323e6" />
 
