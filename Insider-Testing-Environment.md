@@ -60,4 +60,8 @@ Microservice Runtime will connect to WIFI Router in the test lab using these cre
 
 > <img width="800" alt="image" src="https://github.com/user-attachments/assets/6eb9a5cf-b160-4b17-9fce-a9d496beee80" />
 
+> vi. Once you finish the product configuration, you are ready to run your Microservices in the test environment.
 
+> Go to the end of the page, and click "[INSIDER] Test Device Console" button.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/08eaa342-4b28-41e3-93da-00dd6c914b96" />
