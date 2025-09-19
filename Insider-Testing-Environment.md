@@ -4,7 +4,7 @@ Microservice Store provides a (remote) Test Environment for Insiders where the I
 
 The testing environment is
 
-> [STM32-IoTNode](https://www.st.com/en/evaluation-tools/b-l475e-iot01a.html) - STMicro STM32L4 - Arm Cortex-M4 with WIFI Connectivity
+> [STM32-IoTNode](https://www.st.com/en/evaluation-tools/b-l475e-iot01a.html) - STMicro STM32L4 - Arm Cortex-M4 | WIFI Connectivity
 <br>
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/99c092f2-6dcd-4bc4-aaeb-320704f323e6" />
 
@@ -12,7 +12,7 @@ The testing environment is
 
 > We want to show how Microservice Store would transform even minimal Microcontrollers, such as ARMv7-M Cortex-M Cores, into,
 >  - _**Modern & Rich**_ (Containerisation & Microservices for Microcontrollers; virtual environments as independent executables, independent deployment)
->  - _**Secure**_ (isolated, access-controlled spaces, fully authenticated, confidental, PSA/SESIP Compliant with fully automated lifecycle)
+>  - _**Secure**_ (isolated, access-controlled spaces, fully authenticated, confidential, PSA/SESIP Compliant with fully automated lifecycle)
 >  - _**High Performance**_ (No heavy interpreters, Native Machine Binaries with no overhead)
 > products.
 
