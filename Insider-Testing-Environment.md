@@ -1,3 +1,5 @@
+Microservice Store allows developers to build and manage the entire lifecycle of devices in the field. You can deploy a device with Hardware and a minimal Microservice Store Runtime to the field, and then install all the services/middleware and user applications later.
+
 Microservice Store provides a (remote) Test Environment for Insiders where the Insiders can download and run their Microservices and Microservice Test Application on real Hardware.
 
 "Embedded Microservices for Microcontrollers" provided by Microservice Store are platform-agnostic, and supported for almost all architectures, from application-level processors to minimal Microcontrollers/MCUs; even on Arm Cortex-M0!
@@ -18,50 +20,51 @@ Microservice Store provides a (remote) Test Environment for Insiders where the I
 
 ## 2. How to Run the Tests
 
-### 2.1. Log in to "Product Vendor Account"
+### i. Log in to "Product Vendor Account"
+The remote board tests will be running through the test products, so please log in first. [NewEmbeddedEraIP]/Account/Device/Login
 
-i. The remote board tests will be running through the test products, so please log in first. [NewEmbeddedEraIP]/Account/Device/Login
+### ii. Create a Test Product 
 
-> ii. Create a product 
+Please define a product for the test purposes, and the local testing board, will be utilised with the product definition you created.
 
-> <img width="800" alt="image" src="https://github.com/user-attachments/assets/86085c13-804a-40dc-8870-5f8d041d2de2" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/86085c13-804a-40dc-8870-5f8d041d2de2" />
 
-> iii. Set the values for the test device
+### iii. Set the values for the test device
 
-> <img width="600" alt="image" src="https://github.com/user-attachments/assets/da30eb1f-8d6f-4088-aba0-996abd38a608" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/da30eb1f-8d6f-4088-aba0-996abd38a608" />
 
-> Here, please select "STM32L475VGTx" from the device list, which is the Microcontroller used in the test board (STM32-IoTNode).
+Here, please select "STM32L475VGTx" from the device list, which is the Microcontroller used in the test board (STM32-IoTNode).
 
-> And it will be added to the Product List
+And it will be added to the Product List
 
-> <img width="722" height="280" alt="image" src="https://github.com/user-attachments/assets/8e27a343-7d71-401e-9af4-964f52efad4d" />
+<img width="722" height="280" alt="image" src="https://github.com/user-attachments/assets/8e27a343-7d71-401e-9af4-964f52efad4d" />
 
-> Now, click the product to configure it for test purposes.
+Now, click the product to configure it for test purposes.
 
-> iv. Add the required Resources; Test board defines two resources for Microservices: "BSP, a Logical Resource, to access BSP over a SW API", and "Internet, a Universal Resource, to access the Internet"
-> Please add BSP as a Logical Resource, 
+### iv. Add the required Resources; Test board defines two resources for Microservices: "BSP, a Logical Resource, to access BSP over a SW API", and "Internet, a Universal Resource, to access the Internet"
+Please add BSP as a Logical Resource, 
 
-> <img width="800" alt="image" src="https://github.com/user-attachments/assets/e2ff1a82-8056-4e60-abc7-fc33f910a140" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e2ff1a82-8056-4e60-abc7-fc33f910a140" />
 
-> and the Internet as a Universal Resource
+and the Internet as a Universal Resource
 
-> <img width="800" alt="image" src="https://github.com/user-attachments/assets/249222c6-6511-4245-8b44-77738e8ce45c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/249222c6-6511-4245-8b44-77738e8ce45c" />
 
-> <img width="671" alt="image" src="https://github.com/user-attachments/assets/3294e964-868e-48dc-a113-bde62b9c5cca" />
+<img width="671" alt="image" src="https://github.com/user-attachments/assets/3294e964-868e-48dc-a113-bde62b9c5cca" />
 
-> v. Configure the Device (Setting Root Params); The device needs to connect to the Internet, and we need to set the STM32-IoT-Node EVAL WIFI SSID and Pass values in the Root Params.
+### v. Configure the Device (Setting Root Params); The device needs to connect to the Internet, and we need to set the STM32-IoT-Node EVAL WIFI SSID and Pass values in the Root Params.
 
-> Please enter
+Please enter
 
 > * SSID: MSStoreWIFI
 > * Pass: m2St0reW1F1Pass
 
 Microservice Runtime will connect to WIFI Router in the test lab using these credentials.
 
-> <img width="800" alt="image" src="https://github.com/user-attachments/assets/6eb9a5cf-b160-4b17-9fce-a9d496beee80" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6eb9a5cf-b160-4b17-9fce-a9d496beee80" />
 
-> vi. Once you finish the product configuration, you are ready to run your Microservices in the test environment.
+### vi. Once you finish the product configuration, you are ready to run your Microservices in the test environment.
 
-> Go to the end of the page, and click "[INSIDER] Test Device Console" button.
+Go to the end of the page, and click "[INSIDER] Test Device Console" button.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/08eaa342-4b28-41e3-93da-00dd6c914b96" />
