@@ -41,7 +41,9 @@ It will also be added to the Product List.
 
 Now, click the product to configure it for test purposes.
 
-### iv. Define the Product Resources.
+## 3. Test Product Configuration
+
+### i. Define the Product Resources.
 The test board defines two resources for Microservices: 
 > - "BSP: A Logical Resource, to access BSP over a SW API"
 > - "Internet: A Universal Resource, to access the Internet"
@@ -58,7 +60,7 @@ Then, you should have the resource list as follows.
 
 <img width="671" alt="image" src="https://github.com/user-attachments/assets/3294e964-868e-48dc-a113-bde62b9c5cca" />
 
-### v. Configure the Device (Setting Root Params)
+### ii. Configure the Device (Setting Root Params)
 The device needs to connect to the Internet, and we need to set the STM32-IoT-Node EVAL WIFI SSID and Pass values in the Root Params.
 
 Please enter
@@ -69,7 +71,7 @@ The Microservice Runtime will connect to the Wi-Fi router in the test lab using 
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/6eb9a5cf-b160-4b17-9fce-a9d496beee80" />
 
-### vi. Once you finish the product configuration, you are ready to run your Microservices in the test environment.
+### iii. Once you finish the product configuration, you are ready to run your Microservices in the test environment.
 
 Go to the end of the page, and click the "[INSIDER] Test Device Console" button.
 
