@@ -79,7 +79,7 @@ Herein, the developer can add all required Microservices and user applications t
 
 ### i. Adding A Microservice to the Product.
 
-If you created a Microservice and added it to the Microservice Store, now you are ready to use this Microservice in the Product.
+If you created a Microservice and added it to the Microservice Store, you are now ready to use this Microservice in the Product.
 
 > If you haven't created a Microservice yet, please see [Create Your First Microservice in Microservice Store](https://github.com/MicroserviceStore/Insider/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) and [Developing a Microservice Using C and GNU-GCC](https://github.com/MicroserviceStore/Insider/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC)
 
@@ -101,9 +101,22 @@ Product Vendors download the Microservice API below and develop their user appli
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/cbb23951-77cb-4029-80af-36d4aa86f14f" />
 
-However, for a quick test, you can use the Microservice SDK to create a quick User Application that calls your Microservice.
+However, for a quick test, you can use the Microservice SDK to create a quick User Application that calls your Microservice : [Step-6 Testing The Microservice With User Application](https://github.com/MicroserviceStore/Insider/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC#6--step-6-testing-the-microservice-with-user-application)
 
-[Step-6 Testing The Microservice With User Application](https://github.com/MicroserviceStore/Insider/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC#6--step-6-testing-the-microservice-with-user-application)
+Once you build your test application, click "Add Vendor Image" and enter the following details
+> Name: Give a name for your user application.
+> Image Type: "Vendor Application". (Insiders can add only user applications; "Runtime" or "Vendor Microservice" are disabled.)
+> RAM Size: Please use the "RAM Capacity" value from the Microservice Test App Build Output (make testapp CONFIG=<CONFIG_NAME>)
+>           For example, for the "Minimal Microservice"
+
+<img width="715" height="146" alt="image" src="https://github.com/user-attachments/assets/b1697f3e-ef80-4b44-bff5-d86d58a192b4" />
+
+> And upload the test application binary
+
+<img width="738" height="227" alt="image" src="https://github.com/user-attachments/assets/4d38a0e0-19da-416b-a724-da9702c4bec9" />
+
+<img width="607" height="509" alt="image" src="https://github.com/user-attachments/assets/639d5352-0b65-4db5-b7d7-98c4704bbf16" />
+
 
 ## 5. Running the Test Device
 
