@@ -81,9 +81,10 @@ Herein, the developer can add all required Microservices and user applications t
 
 If you created a Microservice and added it to the Microservice Store, now you are ready to use this Microservice in the Product.
 
-> If you haven't created a Microservice yet, please follow the 
+> If you haven't created a Microservice yet, please see [Create Your First Microservice in Microservice Store](https://github.com/MicroserviceStore/Insider/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) and [Developing a Microservice Using C and GNU-GCC](https://github.com/MicroserviceStore/Insider/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC)
 
 Please click the "Add Microservice" button to see the available Microservices.
+
 <img width="700"alt="image" src="https://github.com/user-attachments/assets/81f21722-8e9b-4a2c-94e3-e32ea136c010" />
 
 Please find your Microservice and add/license it to the product.
@@ -93,10 +94,8 @@ Please find your Microservice and add/license it to the product.
 > **IMPORTANT**: That's how Product Vendors license your Microservices, and you get payment for your Microservices.
 
 ### ii. Adding a User Application to Test/Use your Microservice.
-Usually, Microservice Developers provide an API where Product Vendors use this API to call the Microservices. 
+Typically, Microservice Developers provide an API that Product Vendors use to call the Microservices. 
 Product Vendor downloads 
-
-
 
 ## 5. Running the Test Device
 
