@@ -85,7 +85,7 @@ If you created a Microservice and added it to the Microservice Store, now you ar
 
 Please click the "Add Microservice" button to see the available Microservices.
 
-<img width="700"alt="image" src="https://github.com/user-attachments/assets/81f21722-8e9b-4a2c-94e3-e32ea136c010" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/81f21722-8e9b-4a2c-94e3-e32ea136c010" />
 
 Please find your Microservice and add/license it to the product.
 
