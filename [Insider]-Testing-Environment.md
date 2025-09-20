@@ -71,6 +71,14 @@ The Microservice Runtime running on the Test Board will connect to the Wi-Fi rou
 
 ## 4. Adding Microservices and Applications 
 
+Embedded devices need to run "Microservice Runtime" & "Lifecycle Microservice" to access Microservice Store. Herein, these images are automatically downloaded to the test board.
+
+<img width="709" alt="image" src="https://github.com/user-attachments/assets/dbf672a3-db38-408e-9e7f-443bd0c6f2a8" />
+
+Herein, the developer can add all required Microservices and user applications to the product definitions, where the field devices (herein, the test boards) could get all the Microservices one-by-one (remember, Microservices are independent executables which can be deployed individually.)
+
+### i. Adding A Microservice to the Product.
+
 ## 5. Running the Test Device
 
 Once you finish the product configuration, you are ready to run your Microservices in the test environment.
