@@ -94,6 +94,7 @@ Please find your Microservice and add/license it to the product.
 > **IMPORTANT**: That's how Product Vendors license your Microservices, and you get payment for your Microservices.
 
 ### ii. Adding a User Application to Test/Use your Microservice.
+
 Typically, Microservice Developers provide an API that Product Vendors use to call the Microservices..
 
 Product Vendors download the Microservice API below and develop their user applications.
@@ -102,7 +103,7 @@ Product Vendors download the Microservice API below and develop their user appli
 
 However, for a quick test, you can use the Microservice SDK to create a quick User Application that calls your Microservice.
 
-### [Step-6 Testing The Microservice With User Application](https://github.com/MicroserviceStore/Insider/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC#6--step-6-testing-the-microservice-with-user-application)
+[Step-6 Testing The Microservice With User Application](https://github.com/MicroserviceStore/Insider/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC#6--step-6-testing-the-microservice-with-user-application)
 
 ## 5. Running the Test Device
 
