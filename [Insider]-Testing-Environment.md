@@ -18,7 +18,7 @@ Microservice Store provides a (remote) Test Environment for Insiders where the I
 >  - _**High Performance**_ (No heavy interpreters, Native Machine Binaries with no overhead)
 > products.
 
-## 2. How to Run the Tests
+## 2. Test Product Creation
 
 ### i. Log in to "Product Vendor Account"
 The remote board tests will be running through the test products, so please log in first. [NewEmbeddedEraIP]/Account/Device/Login
