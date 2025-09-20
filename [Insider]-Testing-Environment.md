@@ -39,8 +39,6 @@ It will also be added to the Product List.
 
 <img width="722" height="280" alt="image" src="https://github.com/user-attachments/assets/8e27a343-7d71-401e-9af4-964f52efad4d" />
 
-Now, click the product to configure it for test purposes.
-
 ## 3. Test Product Configuration
 
 ### i. Define the Product Resources.
@@ -67,11 +65,15 @@ Please enter
 > * SSID: MSStoreWIFI
 > * Pass: m2St0reW1F1Pass
 
-The Microservice Runtime will connect to the Wi-Fi router in the test lab using the following credentials.
+The Microservice Runtime running on the Test Board will connect to the Wi-Fi router in the test lab using the following credentials.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/6eb9a5cf-b160-4b17-9fce-a9d496beee80" />
 
-### iii. Once you finish the product configuration, you are ready to run your Microservices in the test environment.
+## 4. Adding Microservices and Applications 
+
+## 5. Running the Test Device
+
+Once you finish the product configuration, you are ready to run your Microservices in the test environment.
 
 Go to the end of the page, and click the "[INSIDER] Test Device Console" button.
 
