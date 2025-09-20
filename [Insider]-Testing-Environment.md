@@ -2,7 +2,7 @@ Microservice Store allows developers to build and manage the entire lifecycle of
 
 Microservice Store provides a (remote) Test Environment for Insiders where the Insiders can download and run their Microservices and Microservice Test Application on real Hardware.
 
-"Embedded Microservices for Microcontrollers" provided by Microservice Store are platform-agnostic, and supported for almost all architectures, from application-level processors to minimal Microcontrollers/MCUs; even on Arm Cortex-M0!
+> "Embedded Microservices for Microcontrollers" provided by Microservice Store are platform-agnostic, and supported for almost all architectures, from application-level processors to minimal Microcontrollers/MCUs; even on Arm Cortex-M0!
 
 ## 1. The Remote Test Board
 
