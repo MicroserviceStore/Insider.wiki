@@ -117,10 +117,11 @@ Once you build your test application, click "Add Vendor Image" and enter the fol
 
 <img width="607" height="509" alt="image" src="https://github.com/user-attachments/assets/639d5352-0b65-4db5-b7d7-98c4704bbf16" />
 
-
 ## 5. Running the Test Device
 
 Once you finish the product configuration, you are ready to run your Microservices in the test environment.
+
+> **[IMPORTANT]**: You'll need to book a slot to access the testing environment and wait for your slot. Please visit the link for the booking: https://calendly.com/microservicestore-info
 
 Go to the end of the page, and click the "[INSIDER] Test Device Console" button.
 
