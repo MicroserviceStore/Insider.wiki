@@ -20,11 +20,11 @@
     You will then receive an email about the approvals.
 
 2. ​​​🚀 Create Your First Microservice
-​
+​<br>
     👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) _Learn how the Microservice development workflow works, from templates to SDKs and packaging._
 
     👉 [Getting Started with Microservice Development](https://github.com/MicroserviceStore/us-Template/wiki/Getting-Started-with-Microservice-Development) _A deeper look at how to use SDKs, toolchains, and templates to create production-grade Microservices._
 
-    👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC) A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out.
+    👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC) _A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out._
 
     If you have not submitted your Microservice to the Microservice store, get back to [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) and see the "Add Microservice Versions and Deployment Packages" section.
