@@ -7,10 +7,10 @@
     > 🆔 **IMPORTANT**: We will request a Unique ID during registration. Every account is assigned a 32-bit unique ID in HEX-string format. Please keep these IDs, we will ask you to share them with us to get Insider Access.
     > 💡 Tip: You can embed initials or names using ASCII-based HEX. For example, if your name is "BOB", you might choose: 424F4200 (42 = B, 4F = O, 42 = B, 00 = padding)
 
-    📍Create Developer Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register) 
+    📍Create Developer Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register) <br>
     _(The developer account will allow you to create Microservices.)_
 
-    📍Create Product Vendor Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register)​
+    📍Create Product Vendor Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register) ​<br>
 ​    _(The product vendor account will allow you to run and test accounts like Product Vendors who will use your Microservices.)_
 
 2. 👉 Share your details accounts with info@newembeddedera.com
