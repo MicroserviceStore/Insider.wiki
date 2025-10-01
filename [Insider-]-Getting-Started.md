@@ -20,7 +20,7 @@
     You will then receive an email about the approvals.
 
 2. ​​​🚀 Create Your First Microservice
-​<br>
+​<br><br>
     👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) _Learn how the Microservice development workflow works, from templates to SDKs and packaging._
 
     👉 [Getting Started with Microservice Development](https://github.com/MicroserviceStore/us-Template/wiki/Getting-Started-with-Microservice-Development) _A deeper look at how to use SDKs, toolchains, and templates to create production-grade Microservices._
