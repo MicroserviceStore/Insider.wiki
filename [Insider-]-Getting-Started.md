@@ -21,10 +21,12 @@
 
 2. ​​​🚀 Create Your First Microservice
 ​<br><br>
-    👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) _Learn how the Microservice development workflow works, from templates to SDKs and packaging._
+    👉 [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) (_Learn how the Microservice development workflow works, from templates to SDKs and packaging.__
 
-    👉 [Getting Started with Microservice Development](https://github.com/MicroserviceStore/us-Template/wiki/Getting-Started-with-Microservice-Development) _A deeper look at how to use SDKs, toolchains, and templates to create production-grade Microservices._
+    👉 [Getting Started with Microservice Development](https://github.com/MicroserviceStore/us-Template/wiki/Getting-Started-with-Microservice-Development) (_A deeper look at how to use SDKs, toolchains, and templates to create production-grade Microservices._
 
     👉 [Example: Developing a Microservice Using C and GNU GCC](https://github.com/MicroserviceStore/us-Template/wiki/Example:-Developing-a-Microservice-Using-C-and-GNU-GCC) _A hands-on guide to writing a Microservice using C and GCC, great for embedded developers starting out._
 
     If you have not submitted your Microservice to the Microservice store, get back to [Create Your First Microservice in the Microservice Store](https://github.com/MicroserviceStore/us-Template/wiki/Create-Your-First-Microservice-in-the-Microservice-Store) and see the [Add Microservice Versions and Deployment Packages](https://github.com/MicroserviceStore/Insider/wiki/Create-Your-First-Microservice-in-the-Microservice-Store#:~:text=Add%20Microservice%20Versions%20and%20Deployment%20Packages) section.
+
+    👉 [Run your Microservice in Insider Setup](https://github.com/MicroserviceStore/Insider/wiki/%5BInsider%5D-Testing-Environment) _A remote HW Setup for insiders to run their Microservices on real hardware remotely. _
