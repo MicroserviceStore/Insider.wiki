@@ -28,6 +28,6 @@ Please;
 
 👉 Use [Getting Started ](https://github.com/MicroserviceStore/Insider/wiki/%5BInsider-%5D-Getting-Started) to start your journey.
 
-👉 Use [Discussions ](https://github.com/MicroserviceStore/Insider-Dev/discussions)to ask your questions.
+👉 Use [Discussions ](https://github.com/MicroserviceStore/Insider/discussions)to ask your questions.
 
 👉 Also see the Discord channel: https://discord.gg/DVgTQf88
