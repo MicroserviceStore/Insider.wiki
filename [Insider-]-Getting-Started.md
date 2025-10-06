@@ -9,7 +9,7 @@
 
     📍Create a Developer Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register) _(The developer account will allow you to create Microservices.)_
 
-    📍Create a Product Vendor Account: [Microservicestore/Account/Developer/Register​](http://154.53.182.189:8080/Account/Developer/Register) _(The product vendor account will allow you to run and test your Microservices like a Product Vendor who will be using your Microservices.)_
+    📍Create a Product Vendor Account: [Microservicestore/Account/Device/Register​](http://154.53.182.189:8080/Account/Device/Register) _(The product vendor account will allow you to run and test your Microservices like a Product Vendor who will be using your Microservices.)_
 
 2. 👉 Share your details accounts with info@newembeddedera.com
 
